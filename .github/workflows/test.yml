@@ -19,6 +19,7 @@ jobs:
 
       - uses: hashicorp/setup-terraform@v3
 
-      - run: terraform init
+      - name: Terraform Init
+        run: terraform init -migrate-state
 
       - run: terraform apply -auto-approve
